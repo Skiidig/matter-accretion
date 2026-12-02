@@ -1,0 +1,7 @@
+{
+  "extends": "../../tsconfig.app.json",
+  "compilerOptions": {
+    "tsBuildInfoFile": "../../node_modules/.tmp/tsconfig.accretion.tsbuildinfo"
+  },
+  "include": ["src", "../../src/gl/accretion", "../../src/gl/glUtils.ts", "../../src/experience/math.ts", "../../src/experience/spring.ts"]
+}

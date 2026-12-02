@@ -1,0 +1,63 @@
+/* MATTER — design tokens. Palette, type scale, spacing, focus, motion. */
+
+:root {
+  color-scheme: dark;
+
+  /* Palette */
+  --void: #080909;
+  --ivory: #e8e5dc;
+  --titanium: #929b9d;
+  --amber: #c6a477;
+
+  --hairline: rgba(232, 229, 220, 0.1);
+  --type-secondary: rgba(232, 229, 220, 0.74);
+  --type-body: rgba(232, 229, 220, 0.66);
+  --type-meta: rgba(146, 155, 157, 0.95);
+  --type-quiet: rgba(146, 155, 157, 0.66);
+  --amber-dim: rgba(198, 164, 119, 0.55);
+
+  /* Type families (self-hosted via @fontsource) */
+  --font-display: 'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-body: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, 'Cascadia Mono', Menlo,
+    Consolas, monospace;
+
+  /* Type scale */
+  --size-wordmark: clamp(88px, 20.5vw, 336px);
+  --size-chapter: clamp(38px, 5.4vw, 78px);
+  --size-lede: clamp(17px, 1.45vw, 21px);
+  --size-body: 15.5px;
+  --size-meta: 11px;
+  --size-meta-fixed: 11px;
+
+  /* Layout */
+  --margin: clamp(28px, 4.4vw, 72px);
+  --gutter: 24px;
+  --grid-columns: 12;
+
+  /* Focus */
+  --focus-ring: 2px solid var(--amber);
+  --focus-offset: 3px;
+}
+
+@media (max-width: 1279px) and (min-width: 768px) {
+  :root {
+    --margin: 32px;
+    --gutter: 20px;
+    --grid-columns: 8;
+  }
+}
+
+@media (max-width: 767px) {
+  :root {
+    --margin: 20px;
+    --gutter: 16px;
+    --grid-columns: 4;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion: 0;
+  }
+}

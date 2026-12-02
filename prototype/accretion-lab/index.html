@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <link rel="icon" href="data:,">
+    <title>Accretion study · MATTER</title>
+  </head>
+  <body data-state="starting">
+    <a class="skip visually-hidden" href="#mode">Skip to controls</a>
+    <main>
+      <h1 class="visually-hidden">ACCRETION</h1>
+      <canvas aria-hidden="true"></canvas>
+      <img id="poster" alt="" hidden>
+      <p id="description" class="visually-hidden">Silver grains move along curved currents and folded density. Moving a pointer over the field bends it. Press and drag to redirect nearby material.</p>
+      <p id="status" role="status">Preparing the density field…</p>
+      <form aria-label="Rendering diagnostics">
+        <label>Pass
+          <select id="mode">
+            <option value="a">A · Particles</option>
+            <option value="b">B · Volume</option>
+            <option value="c" selected>C · Hybrid</option>
+          </select>
+        </label>
+        <label>Dispersion <input id="dispersion" type="range" min="0" max="1" step="0.01" value="0"></label>
+        <label>Influence <input id="influence" type="range" min="0" max="1" step="0.01" value="1"></label>
+        <label>Flow speed <input id="speed" type="range" min="0.25" max="1.75" step="0.05" value="1"></label>
+        <label><input id="idle" type="checkbox"> Animate</label>
+        <button id="reset" type="button">Reset</button>
+      </form>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

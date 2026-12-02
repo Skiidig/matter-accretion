@@ -1,0 +1,9 @@
+# Normalize text to LF in the repository and on every platform. The WebGL
+# shaders are imported as raw strings, so consistent line endings keep builds
+# reproducible across checkouts.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.woff binary
+*.woff2 binary

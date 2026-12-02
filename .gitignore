@@ -1,0 +1,17 @@
+node_modules/
+dist/
+dist-ssr/
+*.local
+.DS_Store
+Thumbs.db
+
+# Local verification output (screenshots, reports, logs)
+evaluation/
+evidence/
+*.log
+
+# Vercel CLI link state
+.vercel/
+
+.vercel
+.env*

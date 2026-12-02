@@ -1,0 +1,24 @@
+:root {
+  color-scheme: dark;
+  background: #080909;
+  color: #e8e5dc;
+  font: 11px "IBM Plex Mono", monospace;
+}
+body { margin: 0; }
+canvas { touch-action: pan-y pinch-zoom; }
+canvas, #poster:not([hidden]) { display: block; width: 100vw; height: 100dvh; }
+#poster { object-fit: contain; }
+body[data-state="unavailable"] canvas, body[data-state="unavailable"] form { display: none; }
+form, #status { position: fixed; bottom: 24px; margin: 0; }
+form { right: 24px; left: 24px; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px 16px; }
+input[type='range'] { width: 82px; accent-color: #929b9d; }
+.skip:focus { clip-path: none; width: auto; height: auto; z-index: 1; top: 12px; left: 12px; background: #080909; padding: 8px; color: inherit; }
+#status { left: 24px; max-width: 40ch; }
+label { display: inline-flex; gap: 6px; align-items: center; }
+select, button { font: inherit; color: inherit; background: #080909; padding: 3px; border: 1px solid #626768; }
+:focus-visible { outline: 2px solid #e8e5dc; outline-offset: 3px; }
+[hidden], body[data-capture] form { display: none; }
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+}

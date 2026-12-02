@@ -1,0 +1,61 @@
+{
+  "name": "matter-accretion",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "An interactive computational artwork exploring material concentration, dispersion, and localized influence through WebGL2.",
+  "license": "MIT",
+  "homepage": "https://matter-accretion.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Skiidig/matter-accretion.git"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "webgl2",
+    "creative-coding",
+    "computational-art",
+    "generative-art",
+    "interactive-art",
+    "react",
+    "typescript",
+    "gsap",
+    "vite"
+  ],
+  "scripts": {
+    "dev": "node scripts/serve-matter.mjs dev",
+    "build": "tsc -b && vite build",
+    "preview": "node scripts/serve-matter.mjs preview",
+    "typecheck": "tsc -b --noEmit",
+    "test": "vitest run && node --test scripts/render-lease.test.mjs",
+    "lease:status": "node scripts/render-lease-status.mjs",
+    "accretion:build": "tsc -p prototype/accretion-lab && vite build prototype/accretion-lab",
+    "accretion:preview": "node scripts/serve-matter.mjs preview accretion",
+    "accretion:verify": "node scripts/verify-accretion.mjs",
+    "experience:verify": "node scripts/verify-accretion-experience.mjs",
+    "navigation:verify": "node scripts/verify-navigation.mjs",
+    "laboratory:verify": "node scripts/verify-laboratory.mjs",
+    "lab:capture": "node scripts/capture-lab-viewports.mjs",
+    "a11y:audit": "node scripts/audit-accessibility.mjs"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.1.0",
+    "@fontsource/inter": "^5.1.0",
+    "@fontsource/inter-tight": "^5.1.0",
+    "gsap": "^3.12.5",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "playwright-core": "^1.50.0",
+    "pngjs": "^7.0.0",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.7",
+    "vitest": "^3.0.0"
+  }
+}
